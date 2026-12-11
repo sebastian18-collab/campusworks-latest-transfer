@@ -1,0 +1,7 @@
+FICTIONAL DEVELOPMENT GUIDE — Student maintenance FAQ
+
+How do I report a Wi-Fi issue? Submit a complaint with the building, room, network name and approximate time of the connection failure. IT Services reviews network complaints. Keep passwords out of the description.
+
+How do I report hostel maintenance problems? Open Report an issue, enter your hostel block, floor and room, then describe the fault. Residential Services coordinates hostel repairs.
+
+How can I track repairs? Open My complaints and choose a complaint. Its timeline records review, assignment, progress and resolution. After resolution, submit feedback on the complaint detail page.

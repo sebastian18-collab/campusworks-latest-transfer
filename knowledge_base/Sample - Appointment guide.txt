@@ -1,0 +1,3 @@
+Fictional development guide. Students may include a preferred date, time window and access instructions when reporting a fault. A preference does not reserve a technician. Check the proposed appointment on your complaint. Accept it to confirm the slot, or request another time.
+
+After work is submitted, review the resolution notes and completion photos. Select Confirm resolved to send the repair to an administrator for closure. Select Not resolved and explain the remaining problem to reopen the complaint.
